@@ -1,0 +1,12 @@
+# Environment secrets
+.env
+
+# PHP / Composer
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
